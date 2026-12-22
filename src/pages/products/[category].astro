@@ -1,0 +1,37 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import categories from '../../data/categories.json';
+import { image, byCategory, spec, enquire } from '../../lib';
+export const getStaticPaths = () => categories.map(c => ({ params: { category: c.slug }, props: { c } }));
+const { c } = Astro.props;
+const items = byCategory(c.slug);
+---
+<Base title={c.title} description={`${c.title} by Dynamic Safety: ${items.length} leather articles made in Kolkata, exported worldwide.`}>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>{c.title}</h1>
+      <p>{items.length} articles · Enquire with the art number</p>
+    </header>
+    <ul class="catalog">
+      {items.map(p => {
+        const s = spec(p.desc);
+        return (
+          <li id={p.id}>
+            <div class="tile">
+              <Image src={image(p.image)} alt={`${p.art}: ${s.text}`} widths={[300, 600]} sizes="(min-width:1000px) 22vw, (min-width:600px) 40vw, 90vw" />
+            </div>
+            <div class="meta">
+              <p class="art">{p.art.replace('DS/', '')}<small>Art No. {p.art}</small></p>
+              <p class="desc">{s.text}</p>
+              <p class="foot-row">
+                {s.size && <span class="size">Size {s.size}</span>}
+                <a href={enquire(p.art)}>Enquire</a>
+              </p>
+            </div>
+          </li>
+        );
+      })}
+    </ul>
+  </div>
+</Base>

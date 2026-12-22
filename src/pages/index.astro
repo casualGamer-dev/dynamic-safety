@@ -1,0 +1,58 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import categories from '../data/categories.json';
+import { image, byId, byCategory } from '../lib';
+import banner from '../assets/banner.jpg';
+---
+<Base>
+  <section class="hero">
+    <div class="hero-copy">
+      <h1><span>Leather</span> <span>that takes</span> <span class="ember">the heat.</span></h1>
+      <p>Industrial gloves and welding garments, cut, stitched and packed in our own Kolkata factory, then shipped to importers across Europe and the Americas.</p>
+      <div class="hero-actions">
+        <a class="btn" href="/products/welding">Browse the range</a>
+        <a class="btn ghost" href="/contact">Request a quote</a>
+      </div>
+    </div>
+    <figure class="hero-img">
+      <Image src={banner} alt="A welder in split-leather gauntlet gloves, sparks flying from the torch" widths={[640, 800]} sizes="(min-width:900px) 40vw, 100vw" loading="eager" />
+    </figure>
+  </section>
+
+  <section class="wrap index">
+    <h2>The range</h2>
+    <ul>
+      {categories.map(c => {
+        const items = byCategory(c.slug);
+        return (
+          <li>
+            <a href={`/products/${c.slug}`}>
+              <span class="index-name">{c.title}</span>
+              <span class="index-count">{items.length} articles</span>
+              <span class="index-img"><Image src={image(byId(c.cover).image)} alt="" widths={[160, 320]} sizes="160px" /></span>
+              <span class="index-go" aria-hidden="true">→</span>
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+
+  <section class="proof">
+    <div class="wrap proof-grid">
+      <h2>Made on one floor, checked at every step.</h2>
+      <dl>
+        <div><dt>Leather</dt><dd>Tanned at the Kolkata Leather Complex to REACH requirements.</dd></div>
+        <div><dt>Standards</dt><dd>Gloves and garments made to EN 420 and EN 388, inspected by a former SGS leather inspector.</dd></div>
+        <div><dt>Packing</dt><dd>Each pair is ironed, conditioned in a de-humidification chamber, then packed in air-conditioned rooms so monsoon shipments arrive without mould.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="wrap cta">
+    <h2>Tell us the article number and quantity.</h2>
+    <p>We reply with price, lead time and samples.</p>
+    <a class="btn" href="mailto:sales@dynamicsafety.co.in">sales@dynamicsafety.co.in</a>
+  </section>
+</Base>

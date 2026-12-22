@@ -1,0 +1,55 @@
+---
+import '@fontsource-variable/big-shoulders-display';
+import '@fontsource-variable/instrument-sans';
+import '../styles.css';
+import categories from '../data/categories.json';
+const { title = 'Dynamic Safety', description = 'Leather safety gloves and welding garments, made in Kolkata to EN 420 & EN 388 and exported worldwide.' } = Astro.props;
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const cur = (href: string) => (path === href || path.startsWith(href + '/') ? 'page' : undefined);
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#1d140e" />
+  <title>{title === 'Dynamic Safety' ? 'Dynamic Safety · Leather gloves & welding garments, Kolkata' : `${title} · Dynamic Safety`}</title>
+  <meta name="description" content={description} />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="logo" href="/" aria-label="Dynamic Safety, home">
+      <span>Dynamic Safety</span>
+      <svg viewBox="0 0 120 4" aria-hidden="true"><line x1="1" y1="2" x2="119" y2="2" /></svg>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-label">Menu</span><span class="menu-icon" aria-hidden="true"></span></button>
+    <nav id="site-nav" aria-label="Main">
+      {categories.map(c => <a href={`/products/${c.slug}`} aria-current={cur(`/products/${c.slug}`)}>{c.title}</a>)}
+      <a href="/about" aria-current={cur('/about')}>About</a>
+      <a class="nav-cta" href="/contact" aria-current={cur('/contact')}>Contact</a>
+    </nav>
+  </header>
+  <main id="main"><slot /></main>
+  <footer class="foot">
+    <div>
+      <p class="foot-name">Dynamic Safety</p>
+      <p>115A, Metropolitan Co-Operative Housing Society, Sector EA,<br />Kolkata 700105, West Bengal, India</p>
+    </div>
+    <div>
+      <p><a href="mailto:sales@dynamicsafety.co.in">sales@dynamicsafety.co.in</a></p>
+      <p><a href="tel:+919123397706">+91 91233 97706</a></p>
+      <p><a href="https://wa.me/919830830107">WhatsApp +91 98308 30107</a></p>
+    </div>
+    <p class="foot-fine">© Dynamic Safety. Gloves and garments to EN 420 &amp; EN 388.</p>
+  </footer>
+<script is:inline>
+  const btn = document.querySelector('.menu-btn'), bar = document.querySelector('.bar');
+  const set = (open) => { bar.toggleAttribute('data-open', open); btn.setAttribute('aria-expanded', open); btn.querySelector('.menu-label').textContent = open ? 'Close' : 'Menu'; document.documentElement.classList.toggle('nav-lock', open); };
+  btn.addEventListener('click', () => set(!bar.hasAttribute('data-open')));
+  bar.addEventListener('click', (e) => { if (e.target.closest('nav a')) set(false); });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && bar.hasAttribute('data-open')) { set(false); btn.focus(); } });
+  matchMedia('(min-width: 701px)').addEventListener('change', (m) => m.matches && set(false));
+</script>
+</body>
+</html>
