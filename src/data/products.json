@@ -1,0 +1,240 @@
+[
+ {
+  "id": "d1",
+  "art": "DS/D1",
+  "category": "driver",
+  "desc": "Beige Cow Grain Leather Driver Gloves, straight thumb. Size S – XL.",
+  "image": "d1.jpg"
+ },
+ {
+  "id": "d2",
+  "art": "DS/D2",
+  "category": "driver",
+  "desc": "Beige Cow Grain Leather Driver Gloves, keystone thumb. Size S – XL.",
+  "image": "d2.jpg"
+ },
+ {
+  "id": "d3",
+  "art": "DS/D3",
+  "category": "driver",
+  "desc": "Beige Cow Grain Leather Driver Gloves, keystone thumb with reflective on finger tips. Size S – XL.",
+  "image": "d3.jpg"
+ },
+ {
+  "id": "d4",
+  "art": "DS/D4",
+  "category": "driver",
+  "desc": "White Goat Grain Leather Lined Driver Gloves, Size S – XL.",
+  "image": "d4.jpg"
+ },
+ {
+  "id": "d5",
+  "art": "DS/D5",
+  "category": "driver",
+  "desc": "White Cow Grain Leather Driver Gloves, keystone thumb. Size S – XL.",
+  "image": "d5.jpg"
+ },
+ {
+  "id": "d6",
+  "art": "DS/D6",
+  "category": "driver",
+  "desc": "Yellow Cow Grain Leather Driver Gloves, keystone thumb. Size S – XL.",
+  "image": "d6.jpg"
+ },
+ {
+  "id": "d7",
+  "art": "DS/D7",
+  "category": "driver",
+  "desc": "Yellow Goat Grain Split Leather Driver Gloves, re-in forced palm with Velcro. Size 10.",
+  "image": "d7.jpg"
+ },
+ {
+  "id": "d8",
+  "art": "DS/D8",
+  "category": "driver",
+  "desc": "White Goat Grain Leather Driver Gloves. Size 10",
+  "image": "d8.jpg"
+ },
+ {
+  "id": "d9",
+  "art": "DS/D9",
+  "category": "driver",
+  "desc": "Split Leather Driver Gloves, keystone thumb. Size S – XL.",
+  "image": "d9.jpg"
+ },
+ {
+  "id": "d10",
+  "art": "DS/D10",
+  "category": "driver",
+  "desc": "White Cow Grain Leather Driver Gloves with Split Leather re-in forced palm. Size 10",
+  "image": "d10.jpg"
+ },
+ {
+  "id": "d11",
+  "art": "DS/D11",
+  "category": "driver",
+  "desc": "Yellow Cow Grain Leather Driver Gloves with Split Leather re-in forced palm. Size 10",
+  "image": "d11.jpeg"
+ },
+ {
+  "id": "d12",
+  "art": "DS/D12",
+  "category": "driver",
+  "desc": "Yellow Cow Grain Leather Driver Gloves with Split Leather re-in forced palm. Size 10",
+  "image": "d12.jpeg"
+ },
+ {
+  "id": "c1",
+  "art": "DS/C1",
+  "category": "canadian",
+  "desc": "White Cow Grain Leather Canadian Gloves, flannel lined, drill back and 8cm rubberized cuff. Size 10",
+  "image": "c1.jpg"
+ },
+ {
+  "id": "c3",
+  "art": "DS/C3",
+  "category": "canadian",
+  "desc": "White Grain Leather Palm Split Leather Thumb, knuckle and nail guard. Inside line with cotton back and 7 cm rubberized cuff. Size 10 .",
+  "image": "c3.jpg"
+ },
+ {
+  "id": "c4",
+  "art": "DS/C4",
+  "category": "canadian",
+  "desc": "Split Leather Canadian Gloves with orange back and 7 cm with rubberized cuff. Size 10",
+  "image": "c4.jpg"
+ },
+ {
+  "id": "c5",
+  "art": "DS/C5",
+  "category": "canadian",
+  "desc": "White Cow Grain Leather Canadian Gloves with Red Drill Back and 7cm rubberized cuff. Size 10.",
+  "image": "c5.jpg"
+ },
+ {
+  "id": "c6",
+  "art": "DS/C6",
+  "category": "canadian",
+  "desc": "Split Leather Canadian Gloves, re- in forced palm and 7 cm rubberized cuff. Size 10",
+  "image": "c6.jpg"
+ },
+ {
+  "id": "c7",
+  "art": "DS/C7",
+  "category": "canadian",
+  "desc": "Split Leather Canadian Gloves, re-in forced palm with lined and 7 cm rubberized cuff. Size 10",
+  "image": "c7.jpg"
+ },
+ {
+  "id": "w1",
+  "art": "DS/W1",
+  "category": "welding",
+  "desc": "Split Leather Welder Gloves, re- in forced palm inside line Kevlar stitched 35 cm long. Size 10.",
+  "image": "w1.jpg"
+ },
+ {
+  "id": "w2",
+  "art": "DS/W2",
+  "category": "welding",
+  "desc": "Heat Resistance Split Leather Welder Gloves, inside lined Kevlar stitched 35 cm long. Size 10.",
+  "image": "w2.jpg"
+ },
+ {
+  "id": "w3",
+  "art": "DS/W3",
+  "category": "welding",
+  "desc": "Red Split Leather Welder Gloves, inside lined Kevlar stitched 35 cm long. Size 10",
+  "image": "w3.jpg"
+ },
+ {
+  "id": "w4",
+  "art": "DS/W4",
+  "category": "welding",
+  "desc": "Yellow Split Leather Welder Gloves, inside lined Kevlar stitched 35 cm long. Size 10",
+  "image": "w4.jpg"
+ },
+ {
+  "id": "w5",
+  "art": "DS/W5",
+  "category": "welding",
+  "desc": "Split Leather Welder Gloves,7 cm cuff. 27 cm long. Size 10",
+  "image": "w5.jpg"
+ },
+ {
+  "id": "w6",
+  "art": "DS/W6",
+  "category": "welding",
+  "desc": "Beige Cow Grain Leather Welder Gloves, split leather cuff, 35 cm long. Size 10.",
+  "image": "w6.jpg"
+ },
+ {
+  "id": "w7",
+  "art": "DS/W7",
+  "category": "welding",
+  "desc": "Combi Welder Gloves, inside lined Kevlar stitched 27 cm long. Size 10",
+  "image": "w7.jpg"
+ },
+ {
+  "id": "w8",
+  "art": "DS/W8",
+  "category": "welding",
+  "desc": "White Cow Grain Leather Welder Gloves, split leather cuff, 35 cm long. Size 10",
+  "image": "w8.jpg"
+ },
+ {
+  "id": "wg1",
+  "art": "DS/WG1",
+  "category": "garments",
+  "desc": "White Grain Leather Welding Jacket with kevlar, Size S – XXL",
+  "image": "wg1.jpg"
+ },
+ {
+  "id": "wg2",
+  "art": "DS/WG2",
+  "category": "garments",
+  "desc": "White Split Leather Welding Jacket with kevlar, Size S – XXL.",
+  "image": "wg2.jpg"
+ },
+ {
+  "id": "wg3",
+  "art": "DS/WG3",
+  "category": "garments",
+  "desc": "White Grain Leather Welding Pant with kevlar , Size S – XXL",
+  "image": "wg3.jpg"
+ },
+ {
+  "id": "wg4",
+  "art": "DS/WG4",
+  "category": "garments",
+  "desc": "White Split Leather Welding Pant with kevlar, Size S – XXL",
+  "image": "wg4.jpg"
+ },
+ {
+  "id": "wg5",
+  "art": "DS/WG5",
+  "category": "garments",
+  "desc": "White Grain Leather Leg Guard with kevlar",
+  "image": "wg5.jpg"
+ },
+ {
+  "id": "wg6",
+  "art": "DS/WG6",
+  "category": "garments",
+  "desc": "White Grain Leather Leg Guard with kevlar",
+  "image": "wg6.webp"
+ },
+ {
+  "id": "wg7",
+  "art": "DS/WG7",
+  "category": "garments",
+  "desc": "White Grain Leather Cap with kevlar .",
+  "image": "wg7.jpg"
+ },
+ {
+  "id": "wg8",
+  "art": "DS/WG8",
+  "category": "garments",
+  "desc": "Apron Grain/Split Leather with kevlar , Size 90X60",
+  "image": "wg8.jpg"
+ }
+]
